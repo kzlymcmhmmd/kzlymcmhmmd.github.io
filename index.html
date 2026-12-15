@@ -1,0 +1,165 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kayıp Rotadan – Mobil uygulamalar</title>
+<meta name="description" content="Kayıp Rotadan: Konuş ile konuşarak dil öğren, Kur'an Yolu ile Kur'an'a oyunla ilk adımı at. Reklamsız, ücretsiz, aile dostu mobil uygulamalar.">
+<meta property="og:title" content="Kayıp Rotadan – Mobil uygulamalar">
+<meta property="og:description" content="Konuş ve Kur'an Yolu: reklamsız, ücretsiz, aile dostu mobil uygulamalar.">
+<meta property="og:image" content="img/konus-kapak.webp">
+<link rel="icon" href="img/konus-simge.webp">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#f7f7fc;--card:#fff;--ink:#1f2340;--muted:#5d6385;--line:#e3e5f0;--violet:#5b3fd9;--violet2:#2b1680;--green:#1f6b4c;--green2:#0e3b2c;--gold:#ffc94a;--shadow:0 18px 50px #2b16801a}
+@media (prefers-color-scheme:dark){:root{--bg:#0f1024;--card:#181a36;--ink:#eceefe;--muted:#a3a7c4;--line:#2a2d52;--shadow:0 18px 50px #0006}}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:var(--bg);color:var(--ink);font:17px/1.6 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+a{color:inherit}
+.wrap{max-width:1120px;margin:0 auto;padding:0 20px}
+h1,h2,h3,.brand{font-family:"Baloo 2",system-ui,sans-serif;line-height:1.08}
+/* üst menü */
+nav{position:sticky;top:0;z-index:10;backdrop-filter:saturate(1.4) blur(10px);background:color-mix(in srgb,var(--bg) 82%,transparent);border-bottom:1px solid var(--line)}
+nav .wrap{display:flex;align-items:center;justify-content:space-between;height:64px}
+.brand{font-size:24px;font-weight:800;text-decoration:none;display:flex;gap:10px;align-items:center;white-space:nowrap}
+.brand i{width:30px;height:30px;border-radius:9px;background:linear-gradient(135deg,var(--violet),var(--green));display:inline-block}
+nav ul{display:flex;gap:22px;list-style:none;font-weight:600;font-size:15px}
+nav ul a{text-decoration:none;color:var(--muted);white-space:nowrap} nav ul a:hover{color:var(--ink)}
+@media (max-width:640px){nav ul{gap:14px;font-size:14px} nav ul li.hide{display:none}}
+@media (max-width:480px){.brand{font-size:21px} nav ul li.app{display:none}}
+/* giriş */
+.hero{position:relative;overflow:hidden;padding:84px 0 70px;background:radial-gradient(900px 500px at 10% -10%,#7b5cff55,transparent 60%),radial-gradient(800px 500px at 100% 20%,#2fae7f44,transparent 60%)}
+.hero h1{font-size:clamp(40px,6.4vw,72px);font-weight:800;max-width:840px}
+.hero h1 em{font-style:normal;background:linear-gradient(90deg,var(--violet),#2fae7f);-webkit-background-clip:text;background-clip:text;color:transparent}
+.hero p{margin-top:18px;font-size:clamp(18px,2.2vw,21px);color:var(--muted);max-width:640px}
+.pills{display:flex;flex-wrap:wrap;gap:10px;margin-top:26px}
+.pill{border:1px solid var(--line);background:var(--card);border-radius:999px;padding:8px 16px;font-weight:600;font-size:15px}
+.cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:30px}
+.btn{display:inline-flex;align-items:center;gap:10px;text-decoration:none;font-weight:700;border-radius:14px;padding:13px 22px;border:2px solid transparent;transition:transform .15s}
+.btn:hover{transform:translateY(-2px)}
+.btn.v{background:var(--violet);color:#fff} .btn.g{background:var(--green);color:#fff}
+.btn.o{border-color:var(--line);background:var(--card)}
+.btn img{width:26px;height:26px;border-radius:7px}
+/* uygulama bölümleri */
+section.app{padding:80px 0}
+.app .grid{display:grid;grid-template-columns:1.05fr 1fr;gap:48px;align-items:center}
+@media (max-width:900px){.app .grid{grid-template-columns:1fr;gap:30px}}
+.app .head{display:flex;gap:18px;align-items:center}
+.app .head img{width:84px;height:84px;border-radius:22px;box-shadow:var(--shadow)}
+.app h2{font-size:clamp(34px,4.6vw,48px);font-weight:800}
+.app .tag{color:var(--muted);font-weight:600;margin-top:2px}
+.app .lead{margin-top:22px;font-size:19px}
+.feat{list-style:none;margin-top:22px;display:grid;gap:12px}
+.feat li{display:flex;gap:12px;align-items:flex-start;background:var(--card);border:1px solid var(--line);border-radius:16px;padding:12px 16px}
+.feat li b{font-family:"Baloo 2";font-size:18px;display:block;line-height:1.2}
+.feat li span{color:var(--muted);font-size:15.5px}
+.feat .e{font-size:26px;line-height:1}
+.links{display:flex;flex-wrap:wrap;gap:10px;margin-top:24px}
+.soon{display:inline-block;margin-top:18px;font-size:14px;font-weight:700;color:var(--muted);border:1px dashed var(--line);border-radius:10px;padding:6px 12px}
+/* ekran görüntüleri: yatay kaydırma */
+.shots{display:flex;gap:16px;overflow-x:auto;scroll-snap-type:x mandatory;padding:8px 4px 18px;-webkit-overflow-scrolling:touch}
+.shots img{flex:0 0 auto;width:220px;aspect-ratio:9/16;object-fit:cover;border-radius:22px;scroll-snap-align:start;box-shadow:var(--shadow);background:var(--line)}
+@media (max-width:640px){.shots img{width:170px}}
+.app.k{background:linear-gradient(180deg,transparent,#5b3fd910 30%,transparent)}
+.app.q{background:linear-gradient(180deg,transparent,#1f6b4c12 30%,transparent)}
+.app.k .head h2{color:var(--violet)} .app.q .head h2{color:var(--green)}
+@media (prefers-color-scheme:dark){.app.k .head h2{color:#a998ff}.app.q .head h2{color:#5fd3a2}}
+/* değerler */
+.values{padding:70px 0;border-top:1px solid var(--line)}
+.values h2{font-size:clamp(30px,4vw,40px);font-weight:800;text-align:center}
+.vgrid{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin-top:30px}
+@media (max-width:900px){.vgrid{grid-template-columns:repeat(2,1fr)}} @media (max-width:520px){.vgrid{grid-template-columns:1fr}}
+.v{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:22px}
+.v .e{font-size:30px} .v h3{font-size:21px;margin-top:8px} .v p{color:var(--muted);font-size:15.5px;margin-top:4px}
+/* iletişim + alt bilgi */
+.contact{padding:70px 0}
+.cbox{background:linear-gradient(135deg,var(--violet2),var(--green2));color:#fff;border-radius:28px;padding:44px 32px;text-align:center}
+.cbox h2{font-size:clamp(30px,4vw,40px);font-weight:800}
+.cbox p{opacity:.9;margin-top:8px}
+.cbox a.mail{display:inline-block;margin-top:20px;background:#fff;color:var(--violet2);font-weight:800;text-decoration:none;border-radius:14px;padding:14px 24px;word-break:break-all}
+footer{border-top:1px solid var(--line);padding:30px 0 40px;color:var(--muted);font-size:14.5px}
+footer .wrap{display:flex;flex-wrap:wrap;gap:16px 30px;justify-content:space-between}
+footer h4{color:var(--ink);font-family:"Baloo 2";font-size:17px;margin-bottom:6px}
+footer ul{list-style:none;display:grid;gap:4px} footer a{text-decoration:none} footer a:hover{text-decoration:underline}
+</style>
+</head>
+<body>
+<nav><div class="wrap">
+  <a class="brand" href="#"><i></i>Kayıp Rotadan</a>
+  <ul><li class="app"><a href="#konus">Konuş</a></li><li class="app"><a href="#kuran-yolu">Kur'an Yolu</a></li><li class="hide"><a href="#degerler">Değerlerimiz</a></li><li><a href="#iletisim">İletişim</a></li></ul>
+</div></nav>
+
+<header class="hero"><div class="wrap">
+  <h1>Öğrenmeyi <em>oyuna</em>, güzel alışkanlıkları <em>hayata</em> dönüştüren uygulamalar</h1>
+  <p>Kayıp Rotadan; dil öğrenmeyi ve Kur'an okumayı herkes için kolay, keyifli ve güvenli hâle getiren mobil uygulamalar geliştirir. Reklamsız, ücretsiz ve aile dostu.</p>
+  <div class="pills"><span class="pill">🚫 Reklam yok</span><span class="pill">🆓 Ücretsiz</span><span class="pill">🔒 Verileriniz satılmaz</span><span class="pill">🇹🇷 Türkçe</span></div>
+  <div class="cta">
+    <a class="btn v" href="#konus"><img src="img/konus-simge.webp" alt="">Konuş</a>
+    <a class="btn g" href="#kuran-yolu"><img src="img/kuran-yolu-simge.webp" alt="">Kur'an Yolu</a>
+  </div>
+</div></header>
+
+<section class="app k" id="konus"><div class="wrap grid">
+  <div>
+    <div class="head"><img src="img/konus-simge.webp" alt="Konuş simgesi"><div><h2>Konuş</h2><div class="tag">Konuşarak dil öğren</div></div></div>
+    <p class="lead">İngilizce, Almanca, İspanyolca, İtalyanca ve Arapçayı ezberleyerek değil, gerçek hayattan diyaloglarla ve sesli alıştırmalarla öğren.</p>
+    <ul class="feat">
+      <li><span class="e">🧭</span><div><b>A1'den C2'ye 72 durak</b><span>Her dilde 6 seviye, her durakta dinleme, kalıplar, dilbilgisi, telaffuz ve konuşma.</span></div></li>
+      <li><span class="e">🎙️</span><div><b>Sesli konuş, doğru telaffuz et</b><span>Cümleleri sesli söyle; rehberlerinle kafede, otelde, yolda sahne canlandır.</span></div></li>
+      <li><span class="e">🎮</span><div><b>Oynayarak ezberle</b><span>5 kelime oyunu ve 12 temada 720 resimli kelime kartı.</span></div></li>
+      <li><span class="e">☁️</span><div><b>İlerlemen güvende</b><span>Google ya da e-posta ile hesap aç, ilerlemen buluta yedeklensin.</span></div></li>
+    </ul>
+    <div class="links"><a class="btn o" href="konus/gizlilik.html">Gizlilik politikası</a><a class="btn o" href="konus/hesap-silme.html">Hesap ve veri silme</a></div>
+    <span class="soon">Google Play'de yakında</span>
+  </div>
+  <div class="shots" aria-label="Konuş ekran görüntüleri">
+    <img src="img/konus-ekran-1.webp" alt="Konuş karşılama ekranı" loading="lazy"><img src="img/konus-ekran-2.webp" alt="A1'den C2'ye yolculuk" loading="lazy"><img src="img/konus-ekran-4.webp" alt="Kelime oyunları" loading="lazy"><img src="img/konus-ekran-5.webp" alt="Dinle ve Yakala oyunu" loading="lazy"><img src="img/konus-ekran-6.webp" alt="Resimli kelime kartları" loading="lazy"><img src="img/konus-ekran-7.webp" alt="Sesli sahne pratiği" loading="lazy"><img src="img/konus-ekran-3.webp" alt="Ders ekranı" loading="lazy"><img src="img/konus-ekran-8.webp" alt="Cümle Treni oyunu" loading="lazy">
+  </div>
+</div></section>
+
+<section class="app q" id="kuran-yolu"><div class="wrap grid">
+  <div>
+    <div class="head"><img src="img/kuran-yolu-simge.webp" alt="Kur'an Yolu simgesi"><div><h2>Kur'an Yolu</h2><div class="tag">Elif-ba ve namaz</div></div></div>
+    <p class="lead">Kur'an'a oyunla ilk adım. Çocuklar ve yetişkinler için harf harf, ada ada Kur'an okumayı öğreten; günlük ibadet hayatına da eşlik eden uygulama.</p>
+    <ul class="feat">
+      <li><span class="e">🏝️</span><div><b>Oyunla elif-ba</b><span>15 ada ve 66 ders: harfler, harekeler, kısa sureler ve temel tecvid.</span></div></li>
+      <li><span class="e">📖</span><div><b>Kur'an-ı Kerim ve meali</b><span>114 sure, Arapça metin ve Türkçe meal bir arada; hatim takibi.</span></div></li>
+      <li><span class="e">🕌</span><div><b>Namaz vakitleri ve alarm</b><span>Vakit alarmı, kıble pusulası, ana ekran widget'ı ve Ramazan sayacı.</span></div></li>
+      <li><span class="e">🤲</span><div><b>Her gün bir güzellik</b><span>Günlük ayet ve hadis, dualar, kıssalar, Esmâ-ül Hüsnâ ve zikirmatik.</span></div></li>
+    </ul>
+    <div class="links"><a class="btn o" href="kuran-yolu/gizlilik.html">Gizlilik politikası</a><a class="btn o" href="kuran-yolu/hesap-silme.html">Hesap ve veri silme</a></div>
+    <span class="soon">Google Play'de yakında</span>
+  </div>
+  <div class="shots" aria-label="Kur'an Yolu ekran görüntüleri">
+    <img src="img/kuran-yolu-ekran-1.webp" alt="Kur'an Yolu açılış ekranı" loading="lazy"><img src="img/kuran-yolu-ekran-2.webp" alt="Ada haritası" loading="lazy"><img src="img/kuran-yolu-ekran-4.webp" alt="Kur'an-ı Kerim ve meali" loading="lazy"><img src="img/kuran-yolu-ekran-5.webp" alt="Namaz vakitleri" loading="lazy"><img src="img/kuran-yolu-ekran-3.webp" alt="Harf kütüphanesi" loading="lazy"><img src="img/kuran-yolu-ekran-6.webp" alt="Keşfet" loading="lazy"><img src="img/kuran-yolu-ekran-7.webp" alt="Kıssalar" loading="lazy"><img src="img/kuran-yolu-ekran-8.webp" alt="Esmâ-ül Hüsnâ" loading="lazy">
+  </div>
+</div></section>
+
+<section class="values" id="degerler"><div class="wrap">
+  <h2>Değerlerimiz</h2>
+  <div class="vgrid">
+    <div class="v"><div class="e">🚫</div><h3>Reklamsız</h3><p>Uygulamalarımızda reklam yok; öğrenirken dikkatiniz dağılmaz.</p></div>
+    <div class="v"><div class="e">🔒</div><h3>Gizliliğe saygı</h3><p>En az veriyi toplarız, verilerinizi satmayız ve istediğiniz an silebilirsiniz.</p></div>
+    <div class="v"><div class="e">👨‍👩‍👧</div><h3>Aile dostu</h3><p>Ebeveyn kapısı, güvenli içerik ve her yaşa uygun tasarım.</p></div>
+    <div class="v"><div class="e">🎮</div><h3>Oyunla öğrenme</h3><p>Kısa, eğlenceli, her gün birkaç dakikalık alıştırmalar.</p></div>
+  </div>
+</div></section>
+
+<section class="contact" id="iletisim"><div class="wrap">
+  <div class="cbox">
+    <h2>Bize ulaşın</h2>
+    <p>Sorularınız, önerileriniz ve veri talepleriniz için yazabilirsiniz. En kısa sürede dönüş yapıyoruz.</p>
+    <a class="mail" href="mailto:kizilyamacmuhammed@gmail.com">kizilyamacmuhammed@gmail.com</a>
+  </div>
+</div></section>
+
+<footer><div class="wrap">
+  <div><h4>Kayıp Rotadan</h4><div>@kayiprotadan tarafından geliştirilmiştir.<br>© 2026 Tüm hakları saklıdır.</div></div>
+  <div><h4>Konuş</h4><ul><li><a href="konus/gizlilik.html">Gizlilik politikası</a></li><li><a href="konus/hesap-silme.html">Hesap ve veri silme</a></li></ul></div>
+  <div><h4>Kur'an Yolu</h4><ul><li><a href="kuran-yolu/gizlilik.html">Gizlilik politikası</a></li><li><a href="kuran-yolu/hesap-silme.html">Hesap ve veri silme</a></li></ul></div>
+  <div><h4>İletişim</h4><ul><li><a href="mailto:kizilyamacmuhammed@gmail.com">E-posta gönder</a></li></ul></div>
+</div></footer>
+</body>
+</html>
