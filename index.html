@@ -4,9 +4,9 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Kayıp Rotadan – Mobil uygulamalar</title>
-<meta name="description" content="Kayıp Rotadan: Konuş ile konuşarak dil öğren, Kur'an Yolu ile Kur'an'a oyunla ilk adımı at, Masal Feneri ile resimli ve sesli masallar dinle. Aile dostu mobil uygulamalar.">
+<meta name="description" content="Kayıp Rotadan: Konuş ile konuşarak dil öğren, Kur'an Yolu ile Kur'an'a oyunla ilk adımı at. Aile dostu mobil uygulamalar.">
 <meta property="og:title" content="Kayıp Rotadan – Mobil uygulamalar">
-<meta property="og:description" content="Konuş, Kur'an Yolu ve Masal Feneri: aile dostu mobil uygulamalar.">
+<meta property="og:description" content="Konuş ve Kur'an Yolu: aile dostu mobil uygulamalar.">
 <meta property="og:image" content="img/konus-kapak.webp">
 <link rel="icon" href="img/konus-simge.webp">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -39,7 +39,7 @@ nav ul a{text-decoration:none;color:var(--muted);white-space:nowrap} nav ul a:ho
 .cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:30px}
 .btn{display:inline-flex;align-items:center;gap:10px;text-decoration:none;font-weight:700;border-radius:14px;padding:13px 22px;border:2px solid transparent;transition:transform .15s}
 .btn:hover{transform:translateY(-2px)}
-.btn.v{background:var(--violet);color:#fff} .btn.g{background:var(--green);color:#fff} .btn.n{background:#1E2257;color:#FFC94D}
+.btn.v{background:var(--violet);color:#fff} .btn.g{background:var(--green);color:#fff}
 .btn.o{border-color:var(--line);background:var(--card)}
 .btn img{width:26px;height:26px;border-radius:7px}
 /* uygulama bölümleri */
@@ -65,8 +65,7 @@ section.app{padding:80px 0}
 .app.k{background:linear-gradient(180deg,transparent,#5b3fd910 30%,transparent)}
 .app.q{background:linear-gradient(180deg,transparent,#1f6b4c12 30%,transparent)}
 .app.k .head h2{color:var(--violet)} .app.q .head h2{color:var(--green)}
-.app.m{background:linear-gradient(180deg,transparent,#1E225714 30%,transparent)} .app.m .head h2{color:#2a2f7a}
-@media (prefers-color-scheme:dark){.app.k .head h2{color:#a998ff}.app.q .head h2{color:#5fd3a2}.app.m .head h2{color:#FFC94D}}
+@media (prefers-color-scheme:dark){.app.k .head h2{color:#a998ff}.app.q .head h2{color:#5fd3a2}}
 /* değerler */
 .values{padding:70px 0;border-top:1px solid var(--line)}
 .values h2{font-size:clamp(30px,4vw,40px);font-weight:800;text-align:center}
@@ -89,17 +88,16 @@ footer ul{list-style:none;display:grid;gap:4px} footer a{text-decoration:none} f
 <body>
 <nav><div class="wrap">
   <a class="brand" href="#"><i></i>Kayıp Rotadan</a>
-  <ul><li class="app"><a href="#konus">Konuş</a></li><li class="app"><a href="#kuran-yolu">Kur'an Yolu</a></li><li class="app"><a href="#masal-feneri">Masal Feneri</a></li><li class="hide"><a href="#degerler">Değerlerimiz</a></li><li><a href="#iletisim">İletişim</a></li></ul>
+  <ul><li class="app"><a href="#konus">Konuş</a></li><li class="app"><a href="#kuran-yolu">Kur'an Yolu</a></li><li class="hide"><a href="#degerler">Değerlerimiz</a></li><li><a href="#iletisim">İletişim</a></li></ul>
 </div></nav>
 
 <header class="hero"><div class="wrap">
   <h1>Öğrenmeyi <em>oyuna</em>, güzel alışkanlıkları <em>hayata</em> dönüştüren uygulamalar</h1>
-  <p>Kayıp Rotadan; dil öğrenmeyi, Kur'an okumayı ve masal dinlemeyi herkes için kolay, keyifli ve güvenli hâle getiren mobil uygulamalar geliştirir.</p>
+  <p>Kayıp Rotadan; dil öğrenmeyi ve Kur'an okumayı herkes için kolay, keyifli ve güvenli hâle getiren mobil uygulamalar geliştirir.</p>
   <div class="pills"><span class="pill">👨‍👩‍👧 Aile dostu</span><span class="pill">🎮 Oyunla öğrenme</span><span class="pill">🔒 Verileriniz satılmaz</span><span class="pill">🇹🇷 Türkçe</span></div>
   <div class="cta">
     <a class="btn v" href="#konus"><img src="img/konus-simge.webp" alt="">Konuş</a>
     <a class="btn g" href="#kuran-yolu"><img src="img/kuran-yolu-simge.webp" alt="">Kur'an Yolu</a>
-    <a class="btn n" href="#masal-feneri"><img src="img/masal-feneri-simge.webp" alt="">Masal Feneri</a>
   </div>
 </div></header>
 
@@ -139,28 +137,10 @@ footer ul{list-style:none;display:grid;gap:4px} footer a{text-decoration:none} f
   </div>
 </div></section>
 
-<section class="app m" id="masal-feneri"><div class="wrap grid">
-  <div>
-    <div class="head"><img src="img/masal-feneri-simge.webp" alt="Masal Feneri simgesi"><div><h2>Masal Feneri</h2><div class="tag">Resimli ve sesli masallar</div></div></div>
-    <p class="lead">Çocuklar için 260 resimli ve sesli masal. Keloğlan'dan Nasreddin Hoca'ya, hayvan masallarından uyku masallarına; her sayfası rengârenk resimli.</p>
-    <ul class="feat">
-      <li><span class="e">📚</span><div><b>260 masal, 9 kategori</b><span>Keloğlan, Nasreddin Hoca, Ezop, sihirli masallar, dünya masalları ve daha fazlası.</span></div></li>
-      <li><span class="e">🔊</span><div><b>Sesli anlatım</b><span>Okunan kelime ekranda yanar, sayfa kendiliğinden çevrilir; bayan ya da erkek anlatıcı.</span></div></li>
-      <li><span class="e">🌙</span><div><b>Uyku modu</b><span>Karanlık ekran, ninni müziği ve uyku zamanlayıcısı.</span></div></li>
-      <li><span class="e">👨‍👩‍👧</span><div><b>Ebeveyn kontrolü</b><span>Çocuk profilleri, rozetler, günlük süre sınırı ve korumalı ebeveyn paneli.</span></div></li>
-    </ul>
-    <div class="links"><a class="btn o" href="masal-feneri/gizlilik.html">Gizlilik politikası</a><a class="btn o" href="masal-feneri/hesap-silme.html">Hesap ve veri silme</a></div>
-    <span class="soon">Google Play'de yakında</span>
-  </div>
-  <div class="shots" aria-label="Masal Feneri masal resimleri">
-    <img src="img/masal-feneri-ekran-6.webp" alt="Keloğlan ve Üç Elma" loading="lazy"><img src="img/masal-feneri-ekran-4.webp" alt="Nasreddin Hoca masalı" loading="lazy"><img src="img/masal-feneri-ekran-3.webp" alt="Ayı ve Bal" loading="lazy"><img src="img/masal-feneri-ekran-1.webp" alt="Rüzgâr ile Güneş" loading="lazy"><img src="img/masal-feneri-ekran-2.webp" alt="Sihirli Sofra" loading="lazy"><img src="img/masal-feneri-ekran-7.webp" alt="Renk Çocuğu Gökkuşağı" loading="lazy"><img src="img/masal-feneri-ekran-5.webp" alt="Nehirde Abdest" loading="lazy"><img src="img/masal-feneri-ekran-8.webp" alt="Rüya Yakalayan Kız" loading="lazy">
-  </div>
-</div></section>
-
 <section class="values" id="degerler"><div class="wrap">
   <h2>Değerlerimiz</h2>
   <div class="vgrid">
-    <div class="v"><div class="e">✨</div><h3>Özenli içerik</h3><p>Her ders, masal ve görsel özenle hazırlanır; kalite ilk önceliğimiz.</p></div>
+    <div class="v"><div class="e">✨</div><h3>Özenli içerik</h3><p>Her ders ve görsel özenle hazırlanır; kalite ilk önceliğimiz.</p></div>
     <div class="v"><div class="e">🔒</div><h3>Gizliliğe saygı</h3><p>En az veriyi toplarız, verilerinizi satmayız ve istediğiniz an silebilirsiniz.</p></div>
     <div class="v"><div class="e">👨‍👩‍👧</div><h3>Aile dostu</h3><p>Ebeveyn kapısı, güvenli içerik ve her yaşa uygun tasarım.</p></div>
     <div class="v"><div class="e">🎮</div><h3>Oyunla öğrenme</h3><p>Kısa, eğlenceli, her gün birkaç dakikalık alıştırmalar.</p></div>
@@ -179,7 +159,6 @@ footer ul{list-style:none;display:grid;gap:4px} footer a{text-decoration:none} f
   <div><h4>Kayıp Rotadan</h4><div>Kayıp Rotadan, Muhammed Kızılyamaç'ın mahlasıdır.<br>Geliştirici: Muhammed Kızılyamaç<br>@kayiprotadan tarafından geliştirilmiştir.<br>© 2026 Tüm hakları saklıdır.</div></div>
   <div><h4>Konuş</h4><ul><li><a href="konus/gizlilik.html">Gizlilik politikası</a></li><li><a href="konus/hesap-silme.html">Hesap ve veri silme</a></li></ul></div>
   <div><h4>Kur'an Yolu</h4><ul><li><a href="kuran-yolu/gizlilik.html">Gizlilik politikası</a></li><li><a href="kuran-yolu/hesap-silme.html">Hesap ve veri silme</a></li></ul></div>
-  <div><h4>Masal Feneri</h4><ul><li><a href="masal-feneri/gizlilik.html">Gizlilik politikası</a></li><li><a href="masal-feneri/hesap-silme.html">Hesap ve veri silme</a></li></ul></div>
   <div><h4>İletişim</h4><ul><li><a href="mailto:kizilyamacmuhammed@gmail.com">E-posta gönder</a></li></ul></div>
 </div></footer>
 </body>
