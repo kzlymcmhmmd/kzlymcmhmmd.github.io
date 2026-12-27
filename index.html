@@ -3,10 +3,10 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Kayıp Rotadan – Mobil uygulamalar</title>
-<meta name="description" content="Kayıp Rotadan: Konuş ile konuşarak dil öğren, Kur'an Yolu ile Kur'an'a oyunla ilk adımı at. Aile dostu mobil uygulamalar.">
-<meta property="og:title" content="Kayıp Rotadan – Mobil uygulamalar">
-<meta property="og:description" content="Konuş ve Kur'an Yolu: aile dostu mobil uygulamalar.">
+<title>Kayıp Rotadan – Mobil uygulamalar ve oyunlar</title>
+<meta name="description" content="Kayıp Rotadan: Konuş ile konuşarak dil öğren, Kur'an Yolu ile Kur'an'a oyunla ilk adımı at, Külveyra ile karanlıkta kız kardeşini ara.">
+<meta property="og:title" content="Kayıp Rotadan – Mobil uygulamalar ve oyunlar">
+<meta property="og:description" content="Konuş, Kur'an Yolu ve Külveyra: öğreten uygulamalar, keşfe çıkaran oyunlar.">
 <meta property="og:image" content="img/konus-kapak.webp">
 <link rel="icon" href="img/konus-simge.webp">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -39,7 +39,7 @@ nav ul a{text-decoration:none;color:var(--muted);white-space:nowrap} nav ul a:ho
 .cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:30px}
 .btn{display:inline-flex;align-items:center;gap:10px;text-decoration:none;font-weight:700;border-radius:14px;padding:13px 22px;border:2px solid transparent;transition:transform .15s}
 .btn:hover{transform:translateY(-2px)}
-.btn.v{background:var(--violet);color:#fff} .btn.g{background:var(--green);color:#fff}
+.btn.v{background:var(--violet);color:#fff} .btn.g{background:var(--green);color:#fff} .btn.n{background:#101a24;color:#f2d2a3}
 .btn.o{border-color:var(--line);background:var(--card)}
 .btn img{width:26px;height:26px;border-radius:7px}
 /* uygulama bölümleri */
@@ -66,6 +66,10 @@ section.app{padding:80px 0}
 .app.q{background:linear-gradient(180deg,transparent,#1f6b4c12 30%,transparent)}
 .app.k .head h2{color:var(--violet)} .app.q .head h2{color:var(--green)}
 @media (prefers-color-scheme:dark){.app.k .head h2{color:#a998ff}.app.q .head h2{color:#5fd3a2}}
+.app.n{background:radial-gradient(900px 520px at 85% 10%,#1f4a52aa,transparent 65%),linear-gradient(#060b12,#0b1420);--card:#101c28;--line:#24384a;--ink:#f0e6d4;--muted:#a9b4bb;color:var(--ink)}
+.app.n .head h2{color:#eabb80}
+.app.n .shots img{width:min(440px,78vw);aspect-ratio:16/9;border-radius:16px}
+@media (max-width:900px){.app .grid>*{min-width:0}}
 /* değerler */
 .values{padding:70px 0;border-top:1px solid var(--line)}
 .values h2{font-size:clamp(30px,4vw,40px);font-weight:800;text-align:center}
@@ -88,7 +92,7 @@ footer ul{list-style:none;display:grid;gap:4px} footer a{text-decoration:none} f
 <body>
 <nav><div class="wrap">
   <a class="brand" href="#"><i></i>Kayıp Rotadan</a>
-  <ul><li class="app"><a href="#konus">Konuş</a></li><li class="app"><a href="#kuran-yolu">Kur'an Yolu</a></li><li class="hide"><a href="#degerler">Değerlerimiz</a></li><li><a href="#iletisim">İletişim</a></li></ul>
+  <ul><li class="app"><a href="#konus">Konuş</a></li><li class="app"><a href="#kuran-yolu">Kur'an Yolu</a></li><li class="app"><a href="#kulveyra">Külveyra</a></li><li class="hide"><a href="#degerler">Değerlerimiz</a></li><li><a href="#iletisim">İletişim</a></li></ul>
 </div></nav>
 
 <header class="hero"><div class="wrap">
@@ -98,6 +102,7 @@ footer ul{list-style:none;display:grid;gap:4px} footer a{text-decoration:none} f
   <div class="cta">
     <a class="btn v" href="#konus"><img src="img/konus-simge.webp" alt="">Konuş</a>
     <a class="btn g" href="#kuran-yolu"><img src="img/kuran-yolu-simge.webp" alt="">Kur'an Yolu</a>
+    <a class="btn n" href="#kulveyra"><img src="img/kulveyra-simge.webp" alt="">Külveyra</a>
   </div>
 </div></header>
 
@@ -137,6 +142,24 @@ footer ul{list-style:none;display:grid;gap:4px} footer a{text-decoration:none} f
   </div>
 </div></section>
 
+<section class="app n" id="kulveyra"><div class="wrap grid">
+  <div>
+    <div class="head"><img src="img/kulveyra-simge.webp" alt="Külveyra simgesi"><div><h2>Külveyra</h2><div class="tag">Karanlık bir macera ve bulmaca oyunu</div></div></div>
+    <p class="lead">Kız kardeşin üç gecedir kayıp. Kulenin çanı her çaldığında onun sesini duyuyorsun. Elinde yalnızca bir fener var; bu gece onu eve getireceksin.</p>
+    <ul class="feat">
+      <li><span class="e">🔦</span><div><b>Fenerine dikkat et</b><span>Işık yolunu açar ama bazı yaratıkları da üzerine çeker.</span></div></li>
+      <li><span class="e">🗝️</span><div><b>Eski kapıların sırrını çöz</b><span>Sembolleri eşle, ışığı aynalarla yönlendir, çanların sırasını hatırla.</span></div></li>
+      <li><span class="e">🗺️</span><div><b>12 bölge, 73 bölüm</b><span>Kayıp Orman'dan Son Fener'e uzanan bir yolculuk. İnternetsiz oynanır.</span></div></li>
+      <li><span class="e">🌲</span><div><b>İlk bölge ücretsiz</b><span>Kalan 11 bölge tek seferlik Tam Sürüm ile açılır. Abonelik ve reklam yok.</span></div></li>
+    </ul>
+    <div class="links"><a class="btn o" href="kulveyra/gizlilik.html">Gizlilik politikası</a></div>
+    <span class="soon">App Store ve Google Play için hazırlanıyor</span>
+  </div>
+  <div class="shots" aria-label="Külveyra ekran görüntüleri">
+    <img src="img/kulveyra-ekran-1.webp" alt="Külveyra ana ekranı" loading="lazy"><img src="img/kulveyra-ekran-2.webp" alt="Kayıp Orman'da sembol bulmacası" loading="lazy"><img src="img/kulveyra-ekran-3.webp" alt="Arşivdeki mekanik yaratık" loading="lazy"><img src="img/kulveyra-ekran-4.webp" alt="Batık kasabada yarasa" loading="lazy"><img src="img/kulveyra-ekran-5.webp" alt="Eş sembol bulmacası" loading="lazy"><img src="img/kulveyra-ekran-6.webp" alt="Ormanda bulunan anahtar" loading="lazy">
+  </div>
+</div></section>
+
 <section class="values" id="degerler"><div class="wrap">
   <h2>Değerlerimiz</h2>
   <div class="vgrid">
@@ -159,6 +182,7 @@ footer ul{list-style:none;display:grid;gap:4px} footer a{text-decoration:none} f
   <div><h4>Kayıp Rotadan</h4><div>Kayıp Rotadan, Muhammed Kızılyamaç'ın mahlasıdır.<br>Geliştirici: Muhammed Kızılyamaç<br>@kayiprotadan tarafından geliştirilmiştir.<br>© 2026 Tüm hakları saklıdır.</div></div>
   <div><h4>Konuş</h4><ul><li><a href="konus/gizlilik.html">Gizlilik politikası</a></li><li><a href="konus/hesap-silme.html">Hesap ve veri silme</a></li></ul></div>
   <div><h4>Kur'an Yolu</h4><ul><li><a href="kuran-yolu/gizlilik.html">Gizlilik politikası</a></li><li><a href="kuran-yolu/hesap-silme.html">Hesap ve veri silme</a></li></ul></div>
+  <div><h4>Külveyra</h4><ul><li><a href="kulveyra/gizlilik.html">Gizlilik politikası</a></li><li><a href="kulveyra/privacy.html">Privacy policy</a></li></ul></div>
   <div><h4>İletişim</h4><ul><li><a href="mailto:kizilyamacmuhammed@gmail.com">E-posta gönder</a></li></ul></div>
 </div></footer>
 </body>
